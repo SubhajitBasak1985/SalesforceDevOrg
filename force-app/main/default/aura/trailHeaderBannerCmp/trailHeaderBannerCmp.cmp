@@ -1,0 +1,50 @@
+<aura:component>
+    <div class="slds-page-header">
+        <div class="slds-media">
+            <div class="slds-media__figure">
+                <img class="custom-adj" src="{!$Resource.welcomeBanner}"/>
+            </div>
+            <div class="slds-media__body">
+                <h1 class="slds-page-header__title slds-truncate slds-align-middle customWelcomeBanner" title="Welcome To Media University">Welcome To Media University</h1>
+                
+            </div>
+        </div>
+    </div>
+    <div class="customdivContainer">
+        <div><img class="bannerPicImg" src="{!$Resource.SuccessBanner}"/></div>
+        <div class="slds-panel slds-size_large slds-panel_docked slds-panel_docked-left slds-is-open" aria-hidden="false">
+            <div class="slds-panel__header">
+                <div class="custom-inline">
+                    <div><img class="panelImg" src="{!$Resource.trailheadLogo}"/></div>
+                    <div>
+                        <h2 class="slds-panel__header-title slds-text-heading_small panelheader">European Union Privacy Law Basics</h2>
+                        <h2 class="slds-panel__header-title cust-style">Learn about the General Data Protection Regulation (GDPR) and how to comply</h2>
+                    </div>
+                </div>
+                <lightning:buttonIcon class="customButton" iconName="utility:new" variant="bare" alternativeText="new" />
+                <lightning:buttonIcon class="customButton" iconName="utility:favorite" variant="bare" alternativeText="favorite" />
+            </div>
+            
+        </div> 
+    </div>
+    <!--<c:trailheadCustomAccordian header="Show items" /> -->
+   <!-- <c:trailheadCustomAccordian header="Show items">
+        <aura:set attribute="body">
+            <ui:message>
+                <p>Get to Know EU Privacy Law</p>
+                <p>-15 mins</p>
+            </ui:message>
+            <ui:message>
+                <p>Learn Key Principles of the GDPR</p>
+                <p>-15 mins</p>
+            </ui:message>
+            <ui:message>
+                <p>Implement a GDPR Compliance Program</p>
+                <p>-15 mins</p>
+            </ui:message>
+        </aura:set>
+        
+    </c:trailheadCustomAccordian> -->
+    <c:trailheadTab/>
+    
+</aura:component>

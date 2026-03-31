@@ -1,0 +1,27 @@
+.THIS .container{
+    display: inline-block;
+    position: relative;
+    width: 100%;
+    background: url('https://s20.postimg.org/o09gf7fvx/bag.jpg') no-repeat center top;
+    background-size: contain;
+}
+.THIS .customListBox{
+    border:0;
+}
+ .THIS .slds-form-element__control.icon-prefix > .slds-icon_container:first-child .slds-icon,
+    .THIS .slds-form-element__control.icon-prefix .slds-icon{
+        top:21px;
+        width:16px;
+        height:16px;
+    }
+@media only screen 
+and (min-device-width : 375px) 
+and (max-device-width : 812px)  { 
+.THIS .slds-form-element__control.icon-prefix > .slds-icon_container:first-child .slds-icon,
+    .THIS .slds-form-element__control.icon-prefix .slds-icon{
+              
+        top:14px; 
+        width:16px;
+        height:16px;
+    }
+}

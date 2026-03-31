@@ -1,0 +1,144 @@
+.THIS {
+  padding-bottom: 20px;
+}
+.THIS .slds-show{
+    display : block !important;
+}
+.THIS .slds-hide{
+    display : none !important;
+}
+.THIS .activeTab{
+ background-color: transparent !important;   
+}
+.THIS .activeTab::after {
+    position: absolute;
+    top: 99%;
+    left: 50%;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    pointer-events: none;
+    border-width: 20px;
+    margin-left: -12px;
+    z-index: 999;
+}
+
+.THIS .salesTab{
+    background-color: transparent !important;
+}
+.THIS .serviceTab{
+    background-color: transparent !important;
+}
+.THIS .communityTab{
+    background-color: transparent !important;
+}
+.THIS .slds-tabs_default__item {
+    color: rgb(107, 109, 112);
+    position: relative;
+    padding: 3% 13.5%!important;
+    margin-bottom: -2px;
+    text-transform: uppercase;
+    letter-spacing: .0625em;
+    font-weight: bold;
+    margin: 0 15px 6px 0 !important;
+    
+}
+
+.THIS .slds-tabs_default__item.salesTab:hover{
+     color: white !important;
+    font-weight: bold !important;
+    background-color:#418fde !important;
+}
+.THIS .slds-tabs_default__nav .activeTab.salesTab {
+    background-color: #418fde !important;
+    border: 1px solid #418fde !important;
+    color: #fff;
+}
+.THIS li.salesTab::after {
+   border-top-color: #418fde !important;
+}
+.THIS .slds-tabs_default__item.serviceTab:hover{
+    color: white !important;
+    font-weight: bold !important;
+    background-color: #953bbc !important;
+}
+.THIS .slds-tabs_default__nav .activeTab.serviceTab {
+    background-color: #953bbc !important;
+    border: 1px solid #953bbc !important;
+    color: #fff;
+}
+.THIS li.serviceTab::after {
+   border-top-color: #953bbc !important;
+}
+.THIS .slds-tabs_default__item.communityTab:hover{
+    color: white !important;
+    font-weight: bold !important;
+    background-color:#ffc62c !important;
+}
+
+.THIS .slds-tabs_default__nav .activeTab.communityTab {
+    background-color: #ffc62c !important;
+    border: 1px solid #ffc62c !important;
+    color: #fff;
+}
+.THIS li.communityTab::after {
+   border-top-color: #ffc62c !important;
+}
+/*.THIS .slds-tabs_default__item.activeTab:after{
+      background-color: transparent !important;
+      border-top-color: #418fde !important;
+
+}
+.THIS .slds-tabs_default__item.slds-is-active:after{
+    background-color: transparent !important;
+    border-top-color: #418fde !important;
+}*/
+
+.THIS .slds-tabs_default__item:hover:after{
+     background-color: transparent !important;
+}
+
+.THIS .slds-tabs--default__item{
+    
+    color: rgb(107, 109, 112);
+    position: relative;
+    padding: 3% 13.5%!important;
+    margin-bottom: -2px;
+    text-transform: uppercase;
+    letter-spacing: .0625em;
+    font-weight: bold !important; 
+    margin: 0 15px 6px 0 !important;
+}
+.THIS.slds-tabs_default{
+    display: block;
+    width: 97%;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding-left: 29px;
+    padding-top: 10px;
+}
+.THIS.slds-tabs--default {
+    display: block;
+    width: 97%;
+    background-color: rgba(255, 255, 255, 0.15);
+    padding-left: 29px;
+    padding-top: 10px;
+}
+.THIS .slds-tabs_default__item {
+    color: rgb(107, 109, 112);
+    position: relative;
+    padding: 3rem 12rem;
+    margin-bottom: -2px;
+    text-transform: uppercase;
+    letter-spacing: .0625em;
+    font-weight: bold;
+    border: 1px solid black;
+}
+
+.THIS .business-goals-inset {
+    height: auto;
+    min-height: 340px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background: url(https://image.mail.salesforce.com/lib/fe941c72756404757c/m/2/map-chart-bg.png) repeat;
+}

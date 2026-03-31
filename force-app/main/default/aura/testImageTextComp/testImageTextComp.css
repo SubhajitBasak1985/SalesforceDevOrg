@@ -1,0 +1,20 @@
+.THIS {
+}
+.THIS .customWelcomeBanner
+{
+    color: rgb(249, 249, 250);
+    font-weight: bold;
+    padding-top: 10px; 
+    z-index: 999;
+    position: absolute;
+    top: 12%;
+    left: 4%;
+}
+.THIS .custom-adj{
+    width: 80%;
+    height: auto;
+    padding-left: 10px;
+}
+.THIS .Custom-div-Width{
+    width: 19%;
+}

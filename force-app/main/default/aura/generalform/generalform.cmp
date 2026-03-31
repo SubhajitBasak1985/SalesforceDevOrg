@@ -1,0 +1,72 @@
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global" controller="GoogleApiController">
+    <ltng:require scripts="/resource/googleapis_autocomplete" afterScriptsLoaded="{!c.initAutocomplete}" />
+    <aura:registerEvent name="GoogleMap_Event" type="c:GoogleMap_Event" />
+    <aura:attribute name="autocomplete" type="Object[]" />
+    
+    <div class="container">
+        <hr />
+        
+        <fieldset id="claimHistory" aura:id="claimHistory">
+            <div class="slds-form-element">
+                
+                <label class="slds-form-element__label"><b>Where did the accident occur?</b></label>
+                <div class="slds-form-element__control icon-prefix">
+                    
+                    <div class="customListBox slds-combobox_container slds-has-inline-listbox">
+                        <div class="slds-combobox slds-dropdown-trigger slds-dropdown-trigger_click slds-combobox-lookup" aria-expanded="false" aria-haspopup="listbox" role="combobox" aura:id="searchLookupForAccident">
+                            <div class="slds-combobox__form-element slds-input-has-icon" aura:id="iconDirection">
+                                <span class="slds-icon_container"><img style="left:12px;" src="{!$Resource.Public_claimAssets + '/img/address.svg'}" class="slds-icon slds-icon-text-default" /></span>
+                                
+                                <input value="{!v.selectedLoc}" id="AccidentAddress" aura:id="AccidentAddress" updateOn="input" class="input uiInput uiInputText uiInput--default uiInput--input" onkeyup="{! c.getAccidentAddressAutoComplete}" placeholder="123 ABC Street, Springfield, NSW, 2222"
+                                       />
+                                <div class="slds-form-element__help error slds-hidden" id="reqAccidentAddress" aria-live="assertive" aura:id="reqAccidentAddress">Please select address from auto suggestions or click "Can't find my address".</div>
+                                
+                                <div id="NSWMapError" aura:id="NSWMapError" class="warningPopUp NSWMapError slds-hidden" style="margin-bottom:-30px;margin-top:20px;background-color:#e8007f;min-height:0px">
+                                    <h1><img src="{!$Resource.Public_claimAssets + '/img/warning-icon.svg'}" /> <span class="text">Warning: You can not choose a location outside NSW</span></h1>
+                                </div>
+                                
+                                
+                                <div id="NSWMap" aura:id="NSWMap" class="warningPopUp attentionPopUp NSWMap" style="margin-bottom:-30px;margin-top:20px;min-height:0px">
+                                    <h1><img src="{!$Resource.Public_claimAssets + '/img/attention-icon.svg'}" /> <span class="text">Location must be within NSW</span></h1>
+                                </div>
+                                <div id="listbox-unique-id" role="listbox">
+                                    <ul class="slds-listbox slds-listbox_vertical slds-dropdown slds-dropdown_fluid addrList" style="top:40px;" role="presentation">
+                                        <aura:iteration items="{!v.predictionsForAccident}" var="option">
+                                            <li role="presentation" class="slds-listbox__item" onclick="{!c.selectAccidentAddress}" data-record="{!option.description}" data-placeid="{!option.place_id}">
+                                                <span id="listbox-option-unique-id-01" class="slds-media slds-listbox__option slds-listbox__option_entity slds-listbox__option_has-meta" role="option">
+                                                    <span class="slds-media__body">
+                                                        <span class="slds-listbox__option-text slds-listbox__option-text_entity"><button>{!option.description}</button> </span>
+                                                    </span>
+                                                </span>
+                                            </li>
+                                        </aura:iteration>
+                                        <li role="presentation" class="slds-listbox__item find-address" onclick="{!c.displayManualAccidentAddress}">
+                                            <span id="listbox-option-unique-id-01" class="slds-media slds-listbox__option slds-listbox__option_entity slds-listbox__option_has-meta" role="option">
+                                                <span class="slds-media__body">
+                                                    <span class="slds-listbox__option-text slds-listbox__option-text_entity"><button>Can't find my address</button></span>
+                                                </span>
+                                            </span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+                <div style="width:100%;height:430px;">
+                    <c:googleMap latitude="{!v.latitude}" longitude="{!v.longitude}" insideOutside="{!v.insideOutside}" />
+                </div>
+                
+                
+                
+                
+            </div>
+            
+        </fieldset>
+    </div> 
+    
+    
+    
+</aura:component>

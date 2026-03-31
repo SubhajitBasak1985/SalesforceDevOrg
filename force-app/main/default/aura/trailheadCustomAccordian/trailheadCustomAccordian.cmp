@@ -1,0 +1,24 @@
+<aura:component >
+    <aura:attribute type="string" name="header" />
+    <aura:attribute type="string" name="tabName" />
+    <aura:attribute type="Aura.Component[]" name="body" />
+    <aura:attribute type="Boolean" name="openBody" default="true" />
+    <aura:attribute type="string" name="expand_collapse_text" default="[+]"/>
+    <aura:registerEvent name="cmpEvent" type="c:accordianCollapseExpandEvent"/>
+    <aura:handler event="c:trailheadApplicationEvent" action="{!c.handleApplicationEvent}"/>
+    <div>
+        <div class="Message">
+            <div Class="accordianText">{!v.header}</div>
+            <div onclick="{!c.ToggleExpandCollapse}"><span class="span-hide">{!v.expand_collapse_text}</span> 
+                <lightning:icon aura:id="plus" class="icon-show" iconName="utility:add" size="medium" alternativeText="sss"/>
+                <lightning:icon aura:id="dash" class="icon-hide" iconName="utility:dash" size="medium" alternativeText="sss"/>
+            </div>
+        </div>
+       
+        <aura:if isTrue="{!v.openBody}">
+            <div class="container hide" aura:id ="makeContainerCollapsable">
+                {!v.body}
+            </div>
+        </aura:if>
+    </div>
+</aura:component>

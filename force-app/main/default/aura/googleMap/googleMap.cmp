@@ -1,0 +1,28 @@
+<aura:component implements="force:appHostable">
+<aura:attribute name="latitude" type="Decimal" default="0"/>
+<aura:attribute name="longitude" type="Decimal" default="0"/>
+<aura:attribute name="map" type="Object"/>    
+<aura:attribute name="insideOutside" type="string" default=""/>
+<aura:attribute name="streetNumber" type="string" default=""/>
+<aura:attribute name="street" type="string" default=""/>
+<aura:attribute name="suburb" type="string" default=""/>
+<aura:attribute name="coordinates" type="string" default=""/>    
+<aura:attribute name="state" type="string" default=""/>
+<aura:attribute name="city" type="string" default=""/>
+<aura:attribute name="postCode" type="string" default=""/>
+<aura:attribute name="country" type="string" default=""/>
+ <aura:attribute name="accidentPinAddress" type="string" default=""/>
+<aura:attribute name="addressResult" type="Object[]" default=""/>
+<aura:attribute name="isPinAddress" type="boolean" default="false"/>
+       
+    
+   <aura:handler event="c:GoogleMap_Event"
+    action="{!c.handleEvent}"/>
+    <ltng:require scripts="/resource/jquery" />
+    <ltng:require styles="/resource/leaflet/leaflet.css" />    
+    <ltng:require scripts="/resource/leaflet/leaflet.js"
+             afterScriptsLoaded="{!c.jsLoaded}" />
+  	<div id="mapContain" style="">
+
+  	</div> 
+</aura:component>

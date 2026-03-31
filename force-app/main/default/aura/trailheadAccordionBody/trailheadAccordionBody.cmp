@@ -1,0 +1,223 @@
+<aura:component >
+    <!-- <ui:message>
+        <p>Get to Know EU Privacy Law</p>
+        <p>-15 mins</p>
+    </ui:message>
+    <ui:message>
+        <p>Learn Key Principles of the GDPR</p>
+        <p>-15 mins</p>
+    </ui:message>
+    <ui:message>
+        <p>Implement a GDPR Compliance Program</p>
+        <p>-15 mins</p>
+    </ui:message> -->
+    
+    <aura:attribute type="String" name="headerAtt"/>
+    <aura:attribute type="String" name="tabNameAtt"/>
+    
+    <aura:if isTrue="{!and(v.headerAtt == 'Sales', v.tabNameAtt == 'Sales')}">
+        <div class="primary-content">
+            <section class="primary-content">
+                
+                <img src="http://image.mail.salesforce.com/lib/fe941c72756404757c/m/2/sales-icon-hub.png" width="60" height="60" alt="Sales Cloud Icon"/>
+                
+                <h4>Get Started with Sales Cloud</h4>
+                <p>Everything you need to get up and running with the Sales Cloud.</p>
+                <p><a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=u7r8d8vfQ_gqG7Ad-vYyGGlPnPIti8VPE5jkbbK2tTUc1Bv_aprwrJPm8pA3LAiwx5NP-URLQ_sHm0k57zXzOjMf80Kdy-ebzVOHdtnpHRZjmsper4PDoimUTJbruTq5kKm8ZhTxuzY--tzl4v5yGRDjqSvXc4KE4DhkxyfkJfiekUTMWt2U3i1l2HiMwU_dWt_HKs4Xiq2blSJtBGh4g0wIBlF3attuVZaBUyt9noF21njkUjcbQdNb_BncT3qwHvhHdYJEcg7xZ7UsVU8_u5wQ-AeUPKES62O4YVnGXy01" title="Get Started with Sales Cloud" target="_blank">LEARN MORE &gt;</a> </p>
+                
+                <div class="clearfix"></div>
+                
+                <img src="http://image.mail.salesforce.com/lib/fe941c72756404757c/m/4/Essentials_White_BG_Image.png" width="60" height="60" alt="Sales Cloud Essentials Icon" />
+                
+                <h4>Get Started with Sales Cloud Lightning Essentials</h4>
+                <p>Everything small teams need to get set up and running with Sales Cloud Lightning Essentials.</p>
+                <p><a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=NLc57CwBL5OkEX6Ibtnk9msyAdxpeU2Qm0J-gmkxjQDKlaeGkyeRv-UTkIDmoEkogNiSqcMQdZy0rwYMCniliOReFQ63GTLv2gU_KZZJD3zrbLcTNqymLzR8Lp4p5a8AODhpS1USQejdkI7spxt--yKLs4pP32GDOe0wjqkrVh4oOQjYWwKQMbO2m3z43AWaG7JfC0JUrH6KP7zK4GJosdF2qsqi31283FhzcPcv2rzEGGcyNvb_KZOjX6K03euLEG9XWZ_67bmIKKFnpQuZGeIRcAIDhq6psS8G82wsjI7LqEws3rkun7CrNb9ZGJ0j2XaVQqGgsg2" title="Get Started with Sales Cloud Lightning Essentials" target="_blank">LEARN MORE &gt;</a>  </p>
+                
+                
+                
+                
+            </section>
+            <p class="secondary-header">Related Content</p>
+            <section class="secondary-content">
+                
+                <h4>Get Started with Premier Success Plans</h4>
+                <p>Your go-to for all things Premier.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=CiU1x4RVQYFLGW144_sNpVeD6v9DB4SPg943p694V7bwOnyMfVdeULP0ziQOPwEXQQzw2Mhml6_DzV_633wCi8qmCjwqpvyVE5Ax-mFl5KDceQdypJGBk9z2aioRdq86EuQdgAzypnSPauQ8suflKKycM6HlZSXvHYfwVMIiANnniUPfnpaMKLfTleYcCeJwdrcHrsGyvLWtbX2xRLHyJAuQeU_BBTWo1lz26YrSpG6nHHOiuTv-b2n8vPL38ie00AiZwsz_EZXlHVOzORIatLhR_Olh1pIvDLSL56sMiTM1NngnsJ1Ab6pNrj01" title="Get Started with Premier Success Plans" target="_blank">LEARN MORE &gt;</a>
+                
+                <h4>Unleash Productivity with Lightning Experience</h4>
+                <p>Work smarter, faster, and the way you want with the Lightning Experience.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=MnLg9sd0tA5m2Y6XbBu9EJByoh1EXBb5TaOvFTQptSRC76m_XlFL3tvRU7gGfUBwGPxUDEezsCh2yzjrsO7x1zvYevq4SlIiXYouHfxKLYWGVhSJgC-O8XyGsnl-SUtbLiCyx3Q2Lq_9G1MvSLdZu7Kq4Q5CrlQrZCJxtzBDET4IMS782ZYrmMHBSQ0fw2v-yTSQOkDXkVNFY-AQkB2-XTVaTMx5sBU5lP6yUwcEctNGlXWXiYaZWUDowUIvR7bHLjzETcM9-QgfGkqZKWK3o4_IrACygu_pbiQvimpM3eloxhC_ve7LnujDmQ2" title="Unleash Productivity with Lightning Experience" target="_blank">LEARN MORE &gt;</a>
+                
+                <h4>Get Started with the Salesforce App</h4>
+                <p>Set up the app that lets you run your business on the go.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=YOWay5aVaTGfjycYEVqu7ySkLfFpRPnKDgKqW98rZhidce32bgwfFKR-Bz60Y4v3aC9lpEcN_GnzBunM2oY6t29UQfL2bEQ7kjqRw4IC6ei8CyvE817Mpx6tcD4DgX_bqPQX_V8GlAPWAqY-qou-p99ozi9WC4a9rQDFTv1nKSsJwlLXCVcY5IJtQAA20TBjgSO_26gtmtJCiJxHaANMqntY8IH3TShTAHeO92H_dTYb90OxGFfgOtjcBC4OnOxKrLgWiIhuYYo5r1qWdtOLOycNhiYmXnAFAfu1bdEcA5A1" title="Get Started with the Salesforce App" target="_blank">LEARN MORE &gt;</a>
+                
+                <h4>Get Started with Chatter</h4>
+                <p>Connect your employees, partners, and customers together to collaborate with Chatter.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=z32uQCCrQIzSS4W8GdC6Z2ViI73WNSeZWa3KM4iSDK9s0ZNgXkkhK2BAjmlBcMUwVk5PEJeMtslEeEgsdvEMySggUGCfgf8girIgz4zXC17c0zFQqJovzb91J8PhMI7dvRHLfvsd3R1gTNwrn4-tgr1YId5-db3SCeGQ_MXOFBpiz-3aq5AvClu7nkrrMfy9avfs68yuZZITQHt2NdaYm7ubZiRAVhdWJuluPk78jtF_hjDYtAJ9XLJrV8SrA5YqfX3fEslRDvjWhQyfGpom3B88NXY5J86CPxw4ig2" title="Get Started with Chatter" target="_blank">LEARN MORE &gt;</a>
+                
+                <h4>Get Started with Pardot</h4>
+                <p>Increase revenue and boost productivity with B2B marketing automation.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=UPoQWEvxJKeYYRTalJiVUdoUU0u4rRcToTH4zDjLWgpBL6k5Gnj1uG0h1UVsdoSd2PvT97aWZAmvjx9VzMYIqydc1jU_ywMzkBuZAThmpt3016Qgl2orva2sTrMgLK5bYRZws-QYIJKO_xoAIc6jlPzYOa0Go8qarOooZ9o67P16ao2Fpci3-FIHIosRzCWNOphImrePUqEdsgKZak5B1eM0ay4OJl4_8KdGW8UuxxjF7jZq6XuDbM57NqD6VchveAYY8TXUJ33ddt3WpjXjBbz-sZCC5jKRSd4h0" title="Get Started with Pardot" target="_blank">LEARN MORE &gt;</a>
+                
+                <h4>Get Started with Salesforce Engage</h4>
+                <p>Sell smarter with marketing automation for sales.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=yo_G6cA2RnYT_ixbMgF5nwAG2X_jep9T1621F-KGoaGqjG9N8IXQIQM_VsRvv9SYcz_-ngG_9t5WHA7YNeDdMGqw6ckwYOOLevxiG-cWnuk9HE-pCXOC6d5nL1la6ZO7HKmvu4BiRK-IVMhrvOK_OJCWluSVZMEQsnSveoJMpRFCtfw9wPB65N2j3MzF1-47qbg2IPWvWaNYE6GpyTX9x22rnfBewS6lvi8X88M1GV-Lae_4iCDUN8ylo7a_Y_bgjTTa6TyKHgkmQ3kD0L4hC42wXuQZIGLFDbL3jyMcJHwQIkxsGMwzah8yNIs1" title="Get Started with Salesforce Engage - Admin" target="_blank">LEARN MORE – ADMIN &gt;</a>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=DYRgHcgp2COLijqf7N7TXzjz9HFE1LTJBzwCm-9od94P988Whr6WKrsFkTuU0k_pJcsc73thWHvmoxrCpaE38BCCFlvCph4TlCHQ7qmL4s9gvb1eFrMYT-ltXpjRgEEDjpr2CA7fBou10nSmVKqPC3JvRxqBl2iYyIdkr0ZGNUes2dyK5CKU6LKRbzAP03CDI9D4IQaQGKM_nS9Tc4fY8SVJqpb5nHPC-F4dV2eRKGiXY20zqV9jVuja4-l631YHGd5sYj7PYoi6jUipIKHYDn_eImUOL0C6liS7svV7VfvRqvYKL9o42CXEH3Q1" title="Get Started with Salesforce Engage - Sales User" target="_blank">LEARN MORE – SALES USER &gt;</a>
+                
+                <h4>Get Started with Financial Services Cloud</h4>
+                <p>Everything you need to get up and running with Financial Services Cloud.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=AYivUUpWxLEfyMxEZLv_1hW6kB051FZpp52dvqkRPwUunvrdoPPy20fDp_7HixYEKRt-dLv4E2124cdNeEGwKwdzdWWSXxN0_LE5_2XLJ2XiACbPeq3Zg-carwPLw7Hu0IhDyc2ETF1SPfEntYQMv7izwu95sgf3h1ftzIqIZqh1qtzbjlN4eGBSLQ8JxNMmGihusCUV0ZkogSKK00eZ5kr-AS2iJ1oc4XgUewxNX8rI13KQgHdon3U60lc4Ykl2GUnAj-ou7MseSS6MkGOYXilNmT2YAY10VIMxERFSJYQT1ZJ7fMJiXXrw86YDnw2" title="Get Started with Financial Services Cloud" target="_blank">LEARN MORE &gt;</a>
+                
+                
+                <h4>Get Started with Salesforce Inbox</h4>
+                <p>Drive sales productivity and performance using Salesforce Inbox!</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=0XCRNyb6OZGNGOzLK1AjUpb3vqWxRMrpSpik7t3NMwCv8Gx7tLlxWolF-sEwYTFwtNA9M_6EIwZn8Mg1ZK8OyJtJdDccJf5X7uviUMCBKKrEfTnIHTyTE-TU3tp3ih3j19KbeNfP7-7gu5FFNUiH3uPE1pJkuMkVfc1WGLX3ziEexsXZzfzo2vh12ZPTgCxZKtmoYfb-InrFBJhYcfbgI6fSIckDfexu0N6A3MS18wErOY1hBxHV9KGCJJd6TJPhL0XBc7VuAN02moOwIgujxoMXxOA3ioY350tazVPDd_LfRvVvVfeAW0MeWThS-x9DHOBPWw2" title="Get Started with Salesforce Inbox" target="_blank">LEARN MORE &gt;</a>
+                
+                <h4>Get Started with Salesforce CPQ and Salesforce Billing</h4>
+                <p>Take control of the sales process from Quote-to-Cash, jump from opportunity to revenue.</p>
+                <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=YIZxHvxkp8vCLxARlBk2QV4PBQqiCjkJ3Rb9jNLmfDl8fw03ryA_nbHFTOI7ACtJ8_ciE8sCUEHRYDFLwpzWAp4cbT1b0tzU4Io7acCK8ZT-XvCz0_zI4JHeIe4m4V0mfnga3S6ylAztr2C6A3koLyHbQVVSZeZ-7Bf3LuxxOnI_RbB16KRbZciuk6Dw4lZ1AoqoZ7_hjoprO8OLoAYSTOeP8d60IbEYCw1Njv3Lj7VPB_0ZYMqAoGWmrTaUayp4SfKNdXH4D-w3-1oypTvjB3enjBgoiSNhWuLYopmHyiOynuZmUtW10uJE0L3x-5TluQ2" title="Get Started with Salesforce CPQ and Salesforce Billing" target="_blank">LEARN MORE &gt;</a>
+                
+            </section>
+        </div>
+        <aura:set attribute="else">
+            <aura:if isTrue="{!and(v.headerAtt == 'Service', v.tabNameAtt == 'Service')}">
+                <div class="primary-content">
+                    <section class="primary-content">
+                        
+                        <img src="http://image.mail.salesforce.com/lib/fe941c72756404757c/m/2/sales-icon-hub.png" width="60" height="60" alt="Sales Cloud Icon"/>
+                        
+                        <h4>Get Started with Service  Cloud</h4>
+                        <p>Everything you need to get up and running with the Sales Cloud.</p>
+                        <p><a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=u7r8d8vfQ_gqG7Ad-vYyGGlPnPIti8VPE5jkbbK2tTUc1Bv_aprwrJPm8pA3LAiwx5NP-URLQ_sHm0k57zXzOjMf80Kdy-ebzVOHdtnpHRZjmsper4PDoimUTJbruTq5kKm8ZhTxuzY--tzl4v5yGRDjqSvXc4KE4DhkxyfkJfiekUTMWt2U3i1l2HiMwU_dWt_HKs4Xiq2blSJtBGh4g0wIBlF3attuVZaBUyt9noF21njkUjcbQdNb_BncT3qwHvhHdYJEcg7xZ7UsVU8_u5wQ-AeUPKES62O4YVnGXy01" title="Get Started with Sales Cloud" target="_blank">LEARN MORE &gt;</a> </p>
+                        
+                        <div class="clearfix"></div>
+                        
+                        <img src="http://image.mail.salesforce.com/lib/fe941c72756404757c/m/4/Essentials_White_BG_Image.png" width="60" height="60" alt="Sales Cloud Essentials Icon" />
+                        
+                        <h4>Get Started with Sales Cloud Lightning Essentials</h4>
+                        <p>Everything small teams need to get set up and running with Sales Cloud Lightning Essentials.</p>
+                        <p><a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=NLc57CwBL5OkEX6Ibtnk9msyAdxpeU2Qm0J-gmkxjQDKlaeGkyeRv-UTkIDmoEkogNiSqcMQdZy0rwYMCniliOReFQ63GTLv2gU_KZZJD3zrbLcTNqymLzR8Lp4p5a8AODhpS1USQejdkI7spxt--yKLs4pP32GDOe0wjqkrVh4oOQjYWwKQMbO2m3z43AWaG7JfC0JUrH6KP7zK4GJosdF2qsqi31283FhzcPcv2rzEGGcyNvb_KZOjX6K03euLEG9XWZ_67bmIKKFnpQuZGeIRcAIDhq6psS8G82wsjI7LqEws3rkun7CrNb9ZGJ0j2XaVQqGgsg2" title="Get Started with Sales Cloud Lightning Essentials" target="_blank">LEARN MORE &gt;</a>  </p>
+                        
+                        
+                        
+                        
+                    </section>
+                    <p class="secondary-header">Related Content</p>
+                    <section class="secondary-content">
+                        
+                        <h4>Get Started with Premier Success Plans</h4>
+                        <p>Your go-to for all things Premier.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=CiU1x4RVQYFLGW144_sNpVeD6v9DB4SPg943p694V7bwOnyMfVdeULP0ziQOPwEXQQzw2Mhml6_DzV_633wCi8qmCjwqpvyVE5Ax-mFl5KDceQdypJGBk9z2aioRdq86EuQdgAzypnSPauQ8suflKKycM6HlZSXvHYfwVMIiANnniUPfnpaMKLfTleYcCeJwdrcHrsGyvLWtbX2xRLHyJAuQeU_BBTWo1lz26YrSpG6nHHOiuTv-b2n8vPL38ie00AiZwsz_EZXlHVOzORIatLhR_Olh1pIvDLSL56sMiTM1NngnsJ1Ab6pNrj01" title="Get Started with Premier Success Plans" target="_blank">LEARN MORE &gt;</a>
+                        
+                        <h4>Unleash Productivity with Lightning Experience</h4>
+                        <p>Work smarter, faster, and the way you want with the Lightning Experience.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=MnLg9sd0tA5m2Y6XbBu9EJByoh1EXBb5TaOvFTQptSRC76m_XlFL3tvRU7gGfUBwGPxUDEezsCh2yzjrsO7x1zvYevq4SlIiXYouHfxKLYWGVhSJgC-O8XyGsnl-SUtbLiCyx3Q2Lq_9G1MvSLdZu7Kq4Q5CrlQrZCJxtzBDET4IMS782ZYrmMHBSQ0fw2v-yTSQOkDXkVNFY-AQkB2-XTVaTMx5sBU5lP6yUwcEctNGlXWXiYaZWUDowUIvR7bHLjzETcM9-QgfGkqZKWK3o4_IrACygu_pbiQvimpM3eloxhC_ve7LnujDmQ2" title="Unleash Productivity with Lightning Experience" target="_blank">LEARN MORE &gt;</a>
+                        
+                        <h4>Get Started with the Salesforce App</h4>
+                        <p>Set up the app that lets you run your business on the go.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=YOWay5aVaTGfjycYEVqu7ySkLfFpRPnKDgKqW98rZhidce32bgwfFKR-Bz60Y4v3aC9lpEcN_GnzBunM2oY6t29UQfL2bEQ7kjqRw4IC6ei8CyvE817Mpx6tcD4DgX_bqPQX_V8GlAPWAqY-qou-p99ozi9WC4a9rQDFTv1nKSsJwlLXCVcY5IJtQAA20TBjgSO_26gtmtJCiJxHaANMqntY8IH3TShTAHeO92H_dTYb90OxGFfgOtjcBC4OnOxKrLgWiIhuYYo5r1qWdtOLOycNhiYmXnAFAfu1bdEcA5A1" title="Get Started with the Salesforce App" target="_blank">LEARN MORE &gt;</a>
+                        
+                        <h4>Get Started with Chatter</h4>
+                        <p>Connect your employees, partners, and customers together to collaborate with Chatter.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=z32uQCCrQIzSS4W8GdC6Z2ViI73WNSeZWa3KM4iSDK9s0ZNgXkkhK2BAjmlBcMUwVk5PEJeMtslEeEgsdvEMySggUGCfgf8girIgz4zXC17c0zFQqJovzb91J8PhMI7dvRHLfvsd3R1gTNwrn4-tgr1YId5-db3SCeGQ_MXOFBpiz-3aq5AvClu7nkrrMfy9avfs68yuZZITQHt2NdaYm7ubZiRAVhdWJuluPk78jtF_hjDYtAJ9XLJrV8SrA5YqfX3fEslRDvjWhQyfGpom3B88NXY5J86CPxw4ig2" title="Get Started with Chatter" target="_blank">LEARN MORE &gt;</a>
+                        
+                        <h4>Get Started with Pardot</h4>
+                        <p>Increase revenue and boost productivity with B2B marketing automation.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=UPoQWEvxJKeYYRTalJiVUdoUU0u4rRcToTH4zDjLWgpBL6k5Gnj1uG0h1UVsdoSd2PvT97aWZAmvjx9VzMYIqydc1jU_ywMzkBuZAThmpt3016Qgl2orva2sTrMgLK5bYRZws-QYIJKO_xoAIc6jlPzYOa0Go8qarOooZ9o67P16ao2Fpci3-FIHIosRzCWNOphImrePUqEdsgKZak5B1eM0ay4OJl4_8KdGW8UuxxjF7jZq6XuDbM57NqD6VchveAYY8TXUJ33ddt3WpjXjBbz-sZCC5jKRSd4h0" title="Get Started with Pardot" target="_blank">LEARN MORE &gt;</a>
+                        
+                        <h4>Get Started with Salesforce Engage</h4>
+                        <p>Sell smarter with marketing automation for sales.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=yo_G6cA2RnYT_ixbMgF5nwAG2X_jep9T1621F-KGoaGqjG9N8IXQIQM_VsRvv9SYcz_-ngG_9t5WHA7YNeDdMGqw6ckwYOOLevxiG-cWnuk9HE-pCXOC6d5nL1la6ZO7HKmvu4BiRK-IVMhrvOK_OJCWluSVZMEQsnSveoJMpRFCtfw9wPB65N2j3MzF1-47qbg2IPWvWaNYE6GpyTX9x22rnfBewS6lvi8X88M1GV-Lae_4iCDUN8ylo7a_Y_bgjTTa6TyKHgkmQ3kD0L4hC42wXuQZIGLFDbL3jyMcJHwQIkxsGMwzah8yNIs1" title="Get Started with Salesforce Engage - Admin" target="_blank">LEARN MORE – ADMIN &gt;</a>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=DYRgHcgp2COLijqf7N7TXzjz9HFE1LTJBzwCm-9od94P988Whr6WKrsFkTuU0k_pJcsc73thWHvmoxrCpaE38BCCFlvCph4TlCHQ7qmL4s9gvb1eFrMYT-ltXpjRgEEDjpr2CA7fBou10nSmVKqPC3JvRxqBl2iYyIdkr0ZGNUes2dyK5CKU6LKRbzAP03CDI9D4IQaQGKM_nS9Tc4fY8SVJqpb5nHPC-F4dV2eRKGiXY20zqV9jVuja4-l631YHGd5sYj7PYoi6jUipIKHYDn_eImUOL0C6liS7svV7VfvRqvYKL9o42CXEH3Q1" title="Get Started with Salesforce Engage - Sales User" target="_blank">LEARN MORE – SALES USER &gt;</a>
+                        
+                        <h4>Get Started with Financial Services Cloud</h4>
+                        <p>Everything you need to get up and running with Financial Services Cloud.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=AYivUUpWxLEfyMxEZLv_1hW6kB051FZpp52dvqkRPwUunvrdoPPy20fDp_7HixYEKRt-dLv4E2124cdNeEGwKwdzdWWSXxN0_LE5_2XLJ2XiACbPeq3Zg-carwPLw7Hu0IhDyc2ETF1SPfEntYQMv7izwu95sgf3h1ftzIqIZqh1qtzbjlN4eGBSLQ8JxNMmGihusCUV0ZkogSKK00eZ5kr-AS2iJ1oc4XgUewxNX8rI13KQgHdon3U60lc4Ykl2GUnAj-ou7MseSS6MkGOYXilNmT2YAY10VIMxERFSJYQT1ZJ7fMJiXXrw86YDnw2" title="Get Started with Financial Services Cloud" target="_blank">LEARN MORE &gt;</a>
+                        
+                        
+                        <h4>Get Started with Salesforce Inbox</h4>
+                        <p>Drive sales productivity and performance using Salesforce Inbox!</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=0XCRNyb6OZGNGOzLK1AjUpb3vqWxRMrpSpik7t3NMwCv8Gx7tLlxWolF-sEwYTFwtNA9M_6EIwZn8Mg1ZK8OyJtJdDccJf5X7uviUMCBKKrEfTnIHTyTE-TU3tp3ih3j19KbeNfP7-7gu5FFNUiH3uPE1pJkuMkVfc1WGLX3ziEexsXZzfzo2vh12ZPTgCxZKtmoYfb-InrFBJhYcfbgI6fSIckDfexu0N6A3MS18wErOY1hBxHV9KGCJJd6TJPhL0XBc7VuAN02moOwIgujxoMXxOA3ioY350tazVPDd_LfRvVvVfeAW0MeWThS-x9DHOBPWw2" title="Get Started with Salesforce Inbox" target="_blank">LEARN MORE &gt;</a>
+                        
+                        <h4>Get Started with Salesforce CPQ and Salesforce Billing</h4>
+                        <p>Take control of the sales process from Quote-to-Cash, jump from opportunity to revenue.</p>
+                        <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=YIZxHvxkp8vCLxARlBk2QV4PBQqiCjkJ3Rb9jNLmfDl8fw03ryA_nbHFTOI7ACtJ8_ciE8sCUEHRYDFLwpzWAp4cbT1b0tzU4Io7acCK8ZT-XvCz0_zI4JHeIe4m4V0mfnga3S6ylAztr2C6A3koLyHbQVVSZeZ-7Bf3LuxxOnI_RbB16KRbZciuk6Dw4lZ1AoqoZ7_hjoprO8OLoAYSTOeP8d60IbEYCw1Njv3Lj7VPB_0ZYMqAoGWmrTaUayp4SfKNdXH4D-w3-1oypTvjB3enjBgoiSNhWuLYopmHyiOynuZmUtW10uJE0L3x-5TluQ2" title="Get Started with Salesforce CPQ and Salesforce Billing" target="_blank">LEARN MORE &gt;</a>
+                        
+                    </section>
+                </div>
+                
+                <aura:set attribute="else">
+                    <div class="primary-content">
+                        <section class="primary-content">
+                            
+                            <img src="http://image.mail.salesforce.com/lib/fe941c72756404757c/m/2/sales-icon-hub.png" width="60" height="60" alt="Sales Cloud Icon"/>
+                            
+                            <h4>Get Started with Community Cloud</h4>
+                            <p>Everything you need to get up and running with the Sales Cloud.</p>
+                            <p><a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=u7r8d8vfQ_gqG7Ad-vYyGGlPnPIti8VPE5jkbbK2tTUc1Bv_aprwrJPm8pA3LAiwx5NP-URLQ_sHm0k57zXzOjMf80Kdy-ebzVOHdtnpHRZjmsper4PDoimUTJbruTq5kKm8ZhTxuzY--tzl4v5yGRDjqSvXc4KE4DhkxyfkJfiekUTMWt2U3i1l2HiMwU_dWt_HKs4Xiq2blSJtBGh4g0wIBlF3attuVZaBUyt9noF21njkUjcbQdNb_BncT3qwHvhHdYJEcg7xZ7UsVU8_u5wQ-AeUPKES62O4YVnGXy01" title="Get Started with Sales Cloud" target="_blank">LEARN MORE &gt;</a> </p>
+                            
+                            <div class="clearfix"></div>
+                            
+                            <img src="http://image.mail.salesforce.com/lib/fe941c72756404757c/m/4/Essentials_White_BG_Image.png" width="60" height="60" alt="Sales Cloud Essentials Icon" />
+                            
+                            <h4>Get Started with Sales Cloud Lightning Essentials</h4>
+                            <p>Everything small teams need to get set up and running with Sales Cloud Lightning Essentials.</p>
+                            <p><a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=NLc57CwBL5OkEX6Ibtnk9msyAdxpeU2Qm0J-gmkxjQDKlaeGkyeRv-UTkIDmoEkogNiSqcMQdZy0rwYMCniliOReFQ63GTLv2gU_KZZJD3zrbLcTNqymLzR8Lp4p5a8AODhpS1USQejdkI7spxt--yKLs4pP32GDOe0wjqkrVh4oOQjYWwKQMbO2m3z43AWaG7JfC0JUrH6KP7zK4GJosdF2qsqi31283FhzcPcv2rzEGGcyNvb_KZOjX6K03euLEG9XWZ_67bmIKKFnpQuZGeIRcAIDhq6psS8G82wsjI7LqEws3rkun7CrNb9ZGJ0j2XaVQqGgsg2" title="Get Started with Sales Cloud Lightning Essentials" target="_blank">LEARN MORE &gt;</a>  </p>
+                            
+                            
+                            
+                            
+                        </section>
+                        <p class="secondary-header">Related Content</p>
+                        <section class="secondary-content">
+                            
+                            <h4>Get Started with Premier Success Plans</h4>
+                            <p>Your go-to for all things Premier.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=CiU1x4RVQYFLGW144_sNpVeD6v9DB4SPg943p694V7bwOnyMfVdeULP0ziQOPwEXQQzw2Mhml6_DzV_633wCi8qmCjwqpvyVE5Ax-mFl5KDceQdypJGBk9z2aioRdq86EuQdgAzypnSPauQ8suflKKycM6HlZSXvHYfwVMIiANnniUPfnpaMKLfTleYcCeJwdrcHrsGyvLWtbX2xRLHyJAuQeU_BBTWo1lz26YrSpG6nHHOiuTv-b2n8vPL38ie00AiZwsz_EZXlHVOzORIatLhR_Olh1pIvDLSL56sMiTM1NngnsJ1Ab6pNrj01" title="Get Started with Premier Success Plans" target="_blank">LEARN MORE &gt;</a>
+                            
+                            <h4>Unleash Productivity with Lightning Experience</h4>
+                            <p>Work smarter, faster, and the way you want with the Lightning Experience.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=MnLg9sd0tA5m2Y6XbBu9EJByoh1EXBb5TaOvFTQptSRC76m_XlFL3tvRU7gGfUBwGPxUDEezsCh2yzjrsO7x1zvYevq4SlIiXYouHfxKLYWGVhSJgC-O8XyGsnl-SUtbLiCyx3Q2Lq_9G1MvSLdZu7Kq4Q5CrlQrZCJxtzBDET4IMS782ZYrmMHBSQ0fw2v-yTSQOkDXkVNFY-AQkB2-XTVaTMx5sBU5lP6yUwcEctNGlXWXiYaZWUDowUIvR7bHLjzETcM9-QgfGkqZKWK3o4_IrACygu_pbiQvimpM3eloxhC_ve7LnujDmQ2" title="Unleash Productivity with Lightning Experience" target="_blank">LEARN MORE &gt;</a>
+                            
+                            <h4>Get Started with the Salesforce App</h4>
+                            <p>Set up the app that lets you run your business on the go.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=YOWay5aVaTGfjycYEVqu7ySkLfFpRPnKDgKqW98rZhidce32bgwfFKR-Bz60Y4v3aC9lpEcN_GnzBunM2oY6t29UQfL2bEQ7kjqRw4IC6ei8CyvE817Mpx6tcD4DgX_bqPQX_V8GlAPWAqY-qou-p99ozi9WC4a9rQDFTv1nKSsJwlLXCVcY5IJtQAA20TBjgSO_26gtmtJCiJxHaANMqntY8IH3TShTAHeO92H_dTYb90OxGFfgOtjcBC4OnOxKrLgWiIhuYYo5r1qWdtOLOycNhiYmXnAFAfu1bdEcA5A1" title="Get Started with the Salesforce App" target="_blank">LEARN MORE &gt;</a>
+                            
+                            <h4>Get Started with Chatter</h4>
+                            <p>Connect your employees, partners, and customers together to collaborate with Chatter.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=z32uQCCrQIzSS4W8GdC6Z2ViI73WNSeZWa3KM4iSDK9s0ZNgXkkhK2BAjmlBcMUwVk5PEJeMtslEeEgsdvEMySggUGCfgf8girIgz4zXC17c0zFQqJovzb91J8PhMI7dvRHLfvsd3R1gTNwrn4-tgr1YId5-db3SCeGQ_MXOFBpiz-3aq5AvClu7nkrrMfy9avfs68yuZZITQHt2NdaYm7ubZiRAVhdWJuluPk78jtF_hjDYtAJ9XLJrV8SrA5YqfX3fEslRDvjWhQyfGpom3B88NXY5J86CPxw4ig2" title="Get Started with Chatter" target="_blank">LEARN MORE &gt;</a>
+                            
+                            <h4>Get Started with Pardot</h4>
+                            <p>Increase revenue and boost productivity with B2B marketing automation.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=UPoQWEvxJKeYYRTalJiVUdoUU0u4rRcToTH4zDjLWgpBL6k5Gnj1uG0h1UVsdoSd2PvT97aWZAmvjx9VzMYIqydc1jU_ywMzkBuZAThmpt3016Qgl2orva2sTrMgLK5bYRZws-QYIJKO_xoAIc6jlPzYOa0Go8qarOooZ9o67P16ao2Fpci3-FIHIosRzCWNOphImrePUqEdsgKZak5B1eM0ay4OJl4_8KdGW8UuxxjF7jZq6XuDbM57NqD6VchveAYY8TXUJ33ddt3WpjXjBbz-sZCC5jKRSd4h0" title="Get Started with Pardot" target="_blank">LEARN MORE &gt;</a>
+                            
+                            <h4>Get Started with Salesforce Engage</h4>
+                            <p>Sell smarter with marketing automation for sales.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=yo_G6cA2RnYT_ixbMgF5nwAG2X_jep9T1621F-KGoaGqjG9N8IXQIQM_VsRvv9SYcz_-ngG_9t5WHA7YNeDdMGqw6ckwYOOLevxiG-cWnuk9HE-pCXOC6d5nL1la6ZO7HKmvu4BiRK-IVMhrvOK_OJCWluSVZMEQsnSveoJMpRFCtfw9wPB65N2j3MzF1-47qbg2IPWvWaNYE6GpyTX9x22rnfBewS6lvi8X88M1GV-Lae_4iCDUN8ylo7a_Y_bgjTTa6TyKHgkmQ3kD0L4hC42wXuQZIGLFDbL3jyMcJHwQIkxsGMwzah8yNIs1" title="Get Started with Salesforce Engage - Admin" target="_blank">LEARN MORE – ADMIN &gt;</a>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=DYRgHcgp2COLijqf7N7TXzjz9HFE1LTJBzwCm-9od94P988Whr6WKrsFkTuU0k_pJcsc73thWHvmoxrCpaE38BCCFlvCph4TlCHQ7qmL4s9gvb1eFrMYT-ltXpjRgEEDjpr2CA7fBou10nSmVKqPC3JvRxqBl2iYyIdkr0ZGNUes2dyK5CKU6LKRbzAP03CDI9D4IQaQGKM_nS9Tc4fY8SVJqpb5nHPC-F4dV2eRKGiXY20zqV9jVuja4-l631YHGd5sYj7PYoi6jUipIKHYDn_eImUOL0C6liS7svV7VfvRqvYKL9o42CXEH3Q1" title="Get Started with Salesforce Engage - Sales User" target="_blank">LEARN MORE – SALES USER &gt;</a>
+                            
+                            <h4>Get Started with Financial Services Cloud</h4>
+                            <p>Everything you need to get up and running with Financial Services Cloud.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=AYivUUpWxLEfyMxEZLv_1hW6kB051FZpp52dvqkRPwUunvrdoPPy20fDp_7HixYEKRt-dLv4E2124cdNeEGwKwdzdWWSXxN0_LE5_2XLJ2XiACbPeq3Zg-carwPLw7Hu0IhDyc2ETF1SPfEntYQMv7izwu95sgf3h1ftzIqIZqh1qtzbjlN4eGBSLQ8JxNMmGihusCUV0ZkogSKK00eZ5kr-AS2iJ1oc4XgUewxNX8rI13KQgHdon3U60lc4Ykl2GUnAj-ou7MseSS6MkGOYXilNmT2YAY10VIMxERFSJYQT1ZJ7fMJiXXrw86YDnw2" title="Get Started with Financial Services Cloud" target="_blank">LEARN MORE &gt;</a>
+                            
+                            
+                            <h4>Get Started with Salesforce Inbox</h4>
+                            <p>Drive sales productivity and performance using Salesforce Inbox!</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=0XCRNyb6OZGNGOzLK1AjUpb3vqWxRMrpSpik7t3NMwCv8Gx7tLlxWolF-sEwYTFwtNA9M_6EIwZn8Mg1ZK8OyJtJdDccJf5X7uviUMCBKKrEfTnIHTyTE-TU3tp3ih3j19KbeNfP7-7gu5FFNUiH3uPE1pJkuMkVfc1WGLX3ziEexsXZzfzo2vh12ZPTgCxZKtmoYfb-InrFBJhYcfbgI6fSIckDfexu0N6A3MS18wErOY1hBxHV9KGCJJd6TJPhL0XBc7VuAN02moOwIgujxoMXxOA3ioY350tazVPDd_LfRvVvVfeAW0MeWThS-x9DHOBPWw2" title="Get Started with Salesforce Inbox" target="_blank">LEARN MORE &gt;</a>
+                            
+                            <h4>Get Started with Salesforce CPQ and Salesforce Billing</h4>
+                            <p>Take control of the sales process from Quote-to-Cash, jump from opportunity to revenue.</p>
+                            <a href="http://pages.mail.salesforce.com/Redirect.aspx?EQ=YIZxHvxkp8vCLxARlBk2QV4PBQqiCjkJ3Rb9jNLmfDl8fw03ryA_nbHFTOI7ACtJ8_ciE8sCUEHRYDFLwpzWAp4cbT1b0tzU4Io7acCK8ZT-XvCz0_zI4JHeIe4m4V0mfnga3S6ylAztr2C6A3koLyHbQVVSZeZ-7Bf3LuxxOnI_RbB16KRbZciuk6Dw4lZ1AoqoZ7_hjoprO8OLoAYSTOeP8d60IbEYCw1Njv3Lj7VPB_0ZYMqAoGWmrTaUayp4SfKNdXH4D-w3-1oypTvjB3enjBgoiSNhWuLYopmHyiOynuZmUtW10uJE0L3x-5TluQ2" title="Get Started with Salesforce CPQ and Salesforce Billing" target="_blank">LEARN MORE &gt;</a>
+                            
+                        </section>
+                    </div>
+                    
+                </aura:set>
+                
+            </aura:if>
+        </aura:set>
+    </aura:if>
+    
+    
+</aura:component>

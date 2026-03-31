@@ -1,0 +1,15 @@
+<aura:component >
+    
+    <aura:attribute name="map" type="map" />
+    <aura:attribute name="key" type="string" />
+    <aura:attribute name="value" type="string"/>
+    <aura:attribute type="Boolean" name="onOF" default="true" />
+    <aura:attribute name="type" type="string" />
+    <aura:attribute type="Aura.Component[]" name="body" />
+    
+    <aura:handler name="init" value="{!this}" action="{!c.doInit}"/> 
+    {!v.body}
+    <!--<c:trailheadCustomAccordian header="{!v.key}" expand="{!v.value}" openBody="{!v.onOF}" type="{!v.type}"/> -->
+    
+    
+</aura:component>

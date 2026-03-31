@@ -1,0 +1,54 @@
+.THIS {
+    /*padding-top: 30px;
+    padding-bottom: 30px;*/
+}
+.THIS .icon-show{
+    display : block;
+}
+.THIS .icon-hide{
+    display : none;
+}
+.THIS .icon-show:hover{
+    cursor: pointer; 
+}
+.THIS .icon-hide:hover{
+    cursor: pointer; 
+}
+.THIS .span-hide{
+    display : none;
+}
+.THIS .accordianText{
+    width: 95%;
+    /*float: left;*/
+    height: 100%;
+}
+.THIS div.Message{
+    color: #333333;
+    font-weight: bold;  
+    font-size: 22px;
+    /*background: rgba(0, 0, 0, 0);*/
+    background: #b7c9d3;
+    background-clip: padding-box;
+    box-shadow: 1px 0 3px rgb(0, 95, 178);
+    border: 1px solid rgb(0, 95, 178);
+    width: 95%;
+    margin: 10px auto 0px auto;
+    padding: 25px;
+    border-radius: 5px;
+    display: flex;
+    
+}
+.THIS div.container{
+    margin: 0px 20px 0px 20px;
+}
+.THIS div.expandCollapseValue{
+    cursor: pointer; 
+    width: 95%;
+    /*float: right;*/
+}
+.THIS div.show{
+    display: block;
+}
+.THIS div.hide{
+    display: none;
+}

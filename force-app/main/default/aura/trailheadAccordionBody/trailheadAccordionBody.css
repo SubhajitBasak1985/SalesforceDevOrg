@@ -1,0 +1,59 @@
+.THIS {
+    height: 800px;
+    font-family: 'Salesforce', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #161616;
+    overflow: scroll;
+}
+
+.THIS.primary-content{
+    margin: 0 10px 10px 10px;
+    padding: 26px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 1px 0 3px rgb(0, 95, 178);
+    border: 1px solid rgb(0, 95, 178);
+}
+
+.THIS .secondary-content {
+    padding-left: 80px;
+}
+
+.THIS p.secondary-header {
+    margin: 30px -20px 0 -20px;
+    padding: 10px 0 15px 100px;
+    border-bottom: 1px solid #cdcdcd;
+    background: #ffffff;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.THIS .primary-content p{
+    overflow: hidden;
+    font-size: 14px;
+    line-height: 18px;
+    padding: 0;
+    margin: 0 0 10px 0;
+}
+.THIS .primary-content img {
+    display: inline-block;
+    width: 60px;
+    float: left;
+    margin: 0 20px 10px 0;
+    vertical-align: middle;
+}
+
+.THIS .primary-content h4 {
+    display: inline-block;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: bold;
+}
+.THIS .secondary-content h4 {
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}

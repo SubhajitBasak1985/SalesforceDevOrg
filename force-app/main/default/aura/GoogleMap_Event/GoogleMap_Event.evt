@@ -1,0 +1,5 @@
+<aura:event type="APPLICATION">
+    <aura:attribute name="latitude" type="Decimal" default="0"/>
+	<aura:attribute name="longitude" type="Decimal" default="0"/>
+    <aura:attribute name="selectedLocation" type="string" default="inside"/>
+</aura:event>

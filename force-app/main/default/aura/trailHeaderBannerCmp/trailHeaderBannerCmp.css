@@ -1,0 +1,87 @@
+.THIS {
+}
+
+.THIS.customdivContainer{
+    /*padding-top: 20px;*/
+    padding-left: 30px;
+
+}
+
+.THIS .headerLetter {
+    font-size: 1.5em;
+    padding-bottom: 20px;
+}
+
+.THIS .slds-size_large{
+    width: 97% !important;
+}
+
+.THIS .slds-panel_docked .slds-panel__header-title {
+    text-align: left;
+    width: 100%;
+}
+
+.THIS .slds-panel__header {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: block;
+    position: relative;
+    padding: 2.5rem 3rem;
+    border-bottom: 1px solid rgb(217, 219, 221);
+}
+.THIS.slds-page-header {
+    padding: 1rem;
+    /*border-bottom: 1px solid rgba(0, 0, 0, 0);
+    border-radius: 0;
+    background: rgb(21, 137, 238);
+    background-clip: padding-box;
+    box-shadow: 1px 0 3px rgb(0, 95, 178);
+    border: 1px solid rgb(0, 95, 178); */
+}
+.THIS .cust-style{
+  padding-left: 5px;  
+}
+.THIS .panelheader{
+    padding-top: 15px;
+    padding-left: 5px;
+    font-weight: bold;
+    color: cornflowerblue;
+    width: 95% !important;
+}
+.THIS .slds-panel_docked-left {
+    box-shadow: 1px 0 3px rgb(21, 137, 238);
+}
+.THIS .customButton{
+    float: right;
+    padding-right: 10px;
+}
+.THIS .custom-inline{
+    display: -webkit-box;
+}
+.THIS .img {
+    max-width: 70px;
+    height: auto;
+}
+.THIS .panelImg {
+    max-width: 70px;
+    height: auto;
+}
+.THIS .bannerPicImg{
+    width: 97%;
+    height:350px;
+    padding-bottom: 10px;
+    background-repeat: repeat-x;
+}
+.THIS .custom-adj{
+    width: 95%;
+    height: auto;
+    padding-left: 10px;
+}
+.THIS .customWelcomeBanner
+{
+    color: #0b385f;
+    font-weight: bold;
+    padding-left: 5px;
+    padding-top: 10px;  
+}

@@ -1,0 +1,13 @@
+<aura:component >
+	 <div class="slds-page-header">
+        <div class="slds-media">
+            <div class="slds-media__figure Custom-div-Width">
+                <img class="custom-adj" src="{!$Resource.BlueCircle}"/>
+            </div>
+            <div class="slds-media__body">
+                <h1 class="slds-page-header__title slds-truncate slds-align-middle customWelcomeBanner" title="Welcome Dipu">Welcome Dipu</h1>
+                
+            </div>
+        </div>
+    </div>
+</aura:component>

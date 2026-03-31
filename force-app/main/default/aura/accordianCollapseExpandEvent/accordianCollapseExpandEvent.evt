@@ -1,0 +1,4 @@
+<aura:event type="COMPONENT">
+    <aura:attribute name="expandOnly" type="String"/>
+    <!--<aura:attribute name="bodytype" type="String"/>-->
+</aura:event>
